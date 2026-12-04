@@ -18,9 +18,8 @@ The objective is to understand how routers forward traffic between remote networ
 - Compare static and dynamic routing behavior.
 
 ---
- Video Demonstration
-
-[Insert video demonstration link here]
+ Video Demonstration - [static](Insert video demonstration link here)
+ Video Demonstration - [OSPF](Insert video demonstration link here)
 
 ## Network Topology
 
