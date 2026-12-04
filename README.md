@@ -24,7 +24,7 @@ The objective is to understand how routers forward traffic between remote networ
 
 ## Network Topology
 
-![Routing Lab Topology](images/topology.png)
+<img width="805" height="453" alt="Routing Topology" src="https://github.com/user-attachments/assets/164f00a0-2eaa-4d16-8858-42074ab3b24c" />
 
 ### Static Routing
 
@@ -58,15 +58,17 @@ Each router connects to its own LAN through a switch.
 
 ### Router Interface Addressing
 
+### Router Interface Addressing
+
 | Router | Interface | IP Address | Connected Network |
 |---|---|---|---|
 | Router1 | G0/0 | 192.168.1.1/24 | LAN 1 |
-| Router1 | S0/0/0 | 10.0.12.1/30 | Router1–Router2 |
+| Router1 | G0/1 | 10.0.12.1/30 | Router1–Router2 |
 | Router2 | G0/0 | 192.168.2.1/24 | LAN 2 |
-| Router2 | S0/0/0 | 10.0.12.2/30 | Router1–Router2 |
-| Router2 | S0/0/1 | 10.0.23.1/30 | Router2–Router3 |
+| Router2 | G0/1 | 10.0.12.2/30 | Router1–Router2 |
+| Router2 | G0/2 | 10.0.23.1/30 | Router2–Router3 |
 | Router3 | G0/0 | 192.168.3.1/24 | LAN 3 |
-| Router3 | S0/0/0 | 10.0.23.2/30 | Router2–Router3 |
+| Router3 | G0/1 | 10.0.23.2/30 | Router2–Router3 |
 
 ### Point-to-Point Networks
 
@@ -114,12 +116,12 @@ Each router connects to its own LAN through a switch.
 | Router | Interface | IP Address | Connected Network |
 |---|---|---|---|
 | Router0 | G0/0 | 192.168.4.1/24 | LAN 4 |
-| Router0 | S0/0/0 | 10.0.45.1/30 | Router0–Router4 |
+| Router0 | G0/1 | 10.0.45.1/30 | Router0–Router4 |
 | Router4 | G0/0 | 192.168.5.1/24 | LAN 5 |
-| Router4 | S0/0/0 | 10.0.45.2/30 | Router0–Router4 |
-| Router4 | S0/0/1 | 10.0.56.1/30 | Router4–Router5 |
+| Router4 | G0/1 | 10.0.45.2/30 | Router0–Router4 |
+| Router4 | G0/2 | 10.0.56.1/30 | Router4–Router5 |
 | Router5 | G0/0 | 192.168.6.1/24 | LAN 6 |
-| Router5 | S0/0/0 | 10.0.56.2/30 | Router4–Router5 |
+| Router5 | G0/1 | 10.0.56.2/30 | Router4–Router5 |
 
 ### Point-to-Point Networks
 
