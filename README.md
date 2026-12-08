@@ -20,7 +20,7 @@ The objective is to understand how routers forward traffic between remote networ
 ---
  ## - Video Demonstration [Static](https://youtu.be/Zt1OsNHdL5Y)  
  
- ## - Video Demonstration - [OSPF](comming soon)
+ ## - Video Demonstration - [OSPF demo: coming soon]
 
 ## Network Topology
 
@@ -55,8 +55,6 @@ Each router connects to its own LAN through a switch.
 | PC0 | 192.168.1.0/24 | 192.168.1.10 | 255.255.255.0 | 192.168.1.1 |
 | PC1 | 192.168.2.0/24 | 192.168.2.10 | 255.255.255.0 | 192.168.2.1 |
 | PC2 | 192.168.3.0/24 | 192.168.3.10 | 255.255.255.0 | 192.168.3.1 |
-
-### Router Interface Addressing
 
 ### Router Interface Addressing
 
