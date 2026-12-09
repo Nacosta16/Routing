@@ -137,9 +137,9 @@ Each router connects to its own LAN through a switch.
 | `no shutdown` | Enable router interfaces |
 | `router ospf` | Enable and enter OSPF configuration |
 | `network` | Advertise connected networks and associate them with an OSPF area |
+| `passive interface` | Stops OSPF hellos going out to the PCs, while the LAN still gets advertised |
 | `show ip ospf neighbor` | Verify OSPF neighbor relationships |
 | `show ip route ospf` | Display OSPF-learned routes |
-| `show ip protocols` | Review active routing protocols and configuration |
 | `show ip route` | Inspect dynamically learned routes |
 | `ping` | Test connectivity between devices |
 | `traceroute` | Identify the Layer 3 path to a destination |
